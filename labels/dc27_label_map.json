@@ -1,0 +1,310 @@
+{
+  "class_names_27": {
+    "0": "Background",
+    "1": "Right_I_II",
+    "2": "Right_III",
+    "3": "Right_IV",
+    "4": "Right_V",
+    "5": "Right_VI",
+    "6": "Right_CrusI",
+    "7": "Right_CrusII",
+    "8": "Right_VIIb",
+    "9": "Right_VIIIa",
+    "10": "Right_VIIIb",
+    "11": "Right_IX",
+    "12": "Right_X",
+    "13": "Right_WM",
+    "14": "Left_I_II",
+    "15": "Left_III",
+    "16": "Left_IV",
+    "17": "Left_V",
+    "18": "Left_VI",
+    "19": "Left_CrusI",
+    "20": "Left_CrusII",
+    "21": "Left_VIIb",
+    "22": "Left_VIIIa",
+    "23": "Left_VIIIb",
+    "24": "Left_IX",
+    "25": "Left_X",
+    "26": "Left_WM"
+  },
+  "common_22_contiguous": [
+    {
+      "labels": [
+        14,
+        15,
+        16
+      ],
+      "region": "Left_I_IV"
+    },
+    {
+      "labels": [
+        1,
+        2,
+        3
+      ],
+      "region": "Right_I_IV"
+    },
+    {
+      "labels": [
+        17
+      ],
+      "region": "Left_V"
+    },
+    {
+      "labels": [
+        4
+      ],
+      "region": "Right_V"
+    },
+    {
+      "labels": [
+        18
+      ],
+      "region": "Left_VI"
+    },
+    {
+      "labels": [
+        5
+      ],
+      "region": "Right_VI"
+    },
+    {
+      "labels": [
+        19
+      ],
+      "region": "Left_CrusI"
+    },
+    {
+      "labels": [
+        6
+      ],
+      "region": "Right_CrusI"
+    },
+    {
+      "labels": [
+        20
+      ],
+      "region": "Left_CrusII"
+    },
+    {
+      "labels": [
+        7
+      ],
+      "region": "Right_CrusII"
+    },
+    {
+      "labels": [
+        21
+      ],
+      "region": "Left_VIIb"
+    },
+    {
+      "labels": [
+        8
+      ],
+      "region": "Right_VIIb"
+    },
+    {
+      "labels": [
+        22
+      ],
+      "region": "Left_VIIIa"
+    },
+    {
+      "labels": [
+        9
+      ],
+      "region": "Right_VIIIa"
+    },
+    {
+      "labels": [
+        23
+      ],
+      "region": "Left_VIIIb"
+    },
+    {
+      "labels": [
+        10
+      ],
+      "region": "Right_VIIIb"
+    },
+    {
+      "labels": [
+        24
+      ],
+      "region": "Left_IX"
+    },
+    {
+      "labels": [
+        11
+      ],
+      "region": "Right_IX"
+    },
+    {
+      "labels": [
+        25
+      ],
+      "region": "Left_X"
+    },
+    {
+      "labels": [
+        12
+      ],
+      "region": "Right_X"
+    },
+    {
+      "labels": [
+        26
+      ],
+      "region": "Left_WM"
+    },
+    {
+      "labels": [
+        13
+      ],
+      "region": "Right_WM"
+    }
+  ],
+  "contiguous_to_source_27": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "11": 11,
+    "12": 12,
+    "13": 13,
+    "14": 101,
+    "15": 102,
+    "16": 103,
+    "17": 104,
+    "18": 105,
+    "19": 106,
+    "20": 107,
+    "21": 108,
+    "22": 109,
+    "23": 110,
+    "24": 111,
+    "25": 112,
+    "26": 113
+  },
+  "source_to_contiguous_27": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "11": 11,
+    "12": 12,
+    "13": 13,
+    "101": 14,
+    "102": 15,
+    "103": 16,
+    "104": 17,
+    "105": 18,
+    "106": 19,
+    "107": 20,
+    "108": 21,
+    "109": 22,
+    "110": 23,
+    "111": 24,
+    "112": 25,
+    "113": 26
+  },
+  "total_11_contiguous": [
+    {
+      "labels": [
+        1,
+        2,
+        3,
+        14,
+        15,
+        16
+      ],
+      "region": "I_IV_Total"
+    },
+    {
+      "labels": [
+        4,
+        17
+      ],
+      "region": "V_Total"
+    },
+    {
+      "labels": [
+        5,
+        18
+      ],
+      "region": "VI_Total"
+    },
+    {
+      "labels": [
+        6,
+        19
+      ],
+      "region": "CrusI_Total"
+    },
+    {
+      "labels": [
+        7,
+        20
+      ],
+      "region": "CrusII_Total"
+    },
+    {
+      "labels": [
+        8,
+        21
+      ],
+      "region": "VIIb_Total"
+    },
+    {
+      "labels": [
+        9,
+        22
+      ],
+      "region": "VIIIa_Total"
+    },
+    {
+      "labels": [
+        10,
+        23
+      ],
+      "region": "VIIIb_Total"
+    },
+    {
+      "labels": [
+        11,
+        24
+      ],
+      "region": "IX_Total"
+    },
+    {
+      "labels": [
+        12,
+        25
+      ],
+      "region": "X_Total"
+    },
+    {
+      "labels": [
+        13,
+        26
+      ],
+      "region": "WM_Total"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+numpy
+scipy
+nibabel
+SimpleITK
+Pillow
+torch
+monai
+tensorboard
